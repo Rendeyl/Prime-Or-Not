@@ -1,24 +1,32 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
 <?import javafx.scene.control.TextField?>
 <?import javafx.scene.layout.AnchorPane?>
 <?import javafx.scene.text.Font?>
 <?import javafx.scene.text.Text?>
 
-<AnchorPane prefHeight="381.0" prefWidth="367.0" xmlns="http://javafx.com/javafx/24.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="Controller.Controller">
+<AnchorPane prefHeight="381.0" prefWidth="367.0" style="-fx-background-color: linear-gradient(to bottom, #636363, #8f8f8f);" xmlns="http://javafx.com/javafx/24.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="Controller.Controller">
    <children>
-      <Button fx:id="check" layoutX="157.0" layoutY="273.0" mnemonicParsing="false" onAction="#pressed" text="Check" />
-      <TextField fx:id="input" layoutX="128.0" layoutY="199.0" prefHeight="26.0" prefWidth="112.0" promptText="Enter Number" />
-      <Text layoutX="116.0" layoutY="105.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Prime Or Not?" wrappingWidth="134.8562774658203">
+      <Button fx:id="check" layoutX="215.0" layoutY="74.0" mnemonicParsing="false" onAction="#pressed" prefHeight="0.0" prefWidth="50.0" style="-fx-background-color: #deca7a; -fx-border-color: white;" text="Check" textAlignment="CENTER" textFill="WHITE">
          <font>
-            <Font size="20.0" />
+            <Font name="Sylfaen" size="12.0" />
+         </font></Button>
+      <TextField fx:id="input" layoutX="103.0" layoutY="74.0" prefHeight="26.0" prefWidth="112.0" promptText="Enter Number" />
+      <Text fill="#deca7a" layoutX="90.0" layoutY="49.0" strokeType="OUTSIDE" strokeWidth="0.0" text="PRIME OR NOT?" wrappingWidth="188.45632934570312">
+         <font>
+            <Font name="Times New Roman" size="25.0" />
          </font>
       </Text>
-      <Text fx:id="answer" fill="#00ff07" layoutX="62.0" layoutY="168.0" strokeType="OUTSIDE" strokeWidth="0.0" textAlignment="CENTER" wrappingWidth="242.85623168945312">
+      <Text fx:id="answer" fill="#00ff07" layoutX="63.0" layoutY="158.0" strokeType="OUTSIDE" strokeWidth="0.0" textAlignment="CENTER" wrappingWidth="242.85623168945312">
          <font>
             <Font size="17.0" />
          </font>
       </Text>
+      <Label fx:id="factorial" alignment="TOP_CENTER" layoutX="43.0" layoutY="191.0" prefHeight="164.0" prefWidth="282.0" textAlignment="CENTER" wrapText="true">
+         <font>
+            <Font size="18.0" />
+         </font></Label>
    </children>
 </AnchorPane>
